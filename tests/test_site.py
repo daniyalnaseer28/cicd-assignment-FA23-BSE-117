@@ -38,7 +38,7 @@ def test_main_heading(driver):
 
 def test_name_and_roll_number(driver):
     driver.get(BASE_URL)
-    assert driver.find_element(By.ID, "student-name").text == "Name: Daniyal Naseer"
+    assert driver.find_element(By.ID, "student-name").text == "Name: Daniyal Naseer (v2)"
     assert driver.find_element(By.ID, "roll-number").text == "Roll Number: FA23-BSE-117"
 
 
